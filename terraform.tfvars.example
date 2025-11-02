@@ -1,0 +1,20 @@
+# Example terraform.tfvars file
+# Copy this to terraform.tfvars and customize your values
+# terraform.tfvars is gitignored for security
+
+resource_group_name = "rg-aks-demo"
+location            = "eastus"
+cluster_name        = "aks-demo-cluster"
+dns_prefix          = "aksdemo"
+node_count          = 1
+vm_size             = "Standard_B2s"
+
+# Optional: specify Kubernetes version
+# kubernetes_version = "1.28"
+
+# Optional: customize tags
+# tags = {
+#   Environment = "dev"
+#   Project     = "my-project"
+#   ManagedBy   = "terraform"
+# }
